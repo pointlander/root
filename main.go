@@ -15,11 +15,11 @@ import (
 
 func main() {
 	input := big.NewFloat(3)
-	input.SetPrec(1024)
+	input.SetPrec(32 * 1024)
 	root := big.NewFloat(0)
-	root.SetPrec(1024)
+	root.SetPrec(32 * 1024)
 	root.Sqrt(input)
-	str := root.Text('f', 1024)
+	str := root.Text('f', 32*1024)
 	fmt.Println(str)
 
 	var values plotter.Values
